@@ -26,7 +26,8 @@ window.BENTIKIR = {
     "13": "",  // Çizgi film 2: Lıkır'ın Bulutu
     "g10k": "CGEb7UeHkrQ", // Önemli günler: 10 Kasım, Atam Her Gün Bizimle
     "g20k": "EzcE4Z_bw_Q", // Önemli günler: 20 Kasım Dünya Çocuk Hakları Günü
-    "g24k": "1HMmdJ6K3FQ"  // Önemli günler: 24 Kasım Öğretmenler Günü, Öğretmenim Sensin
+    "g24k": "1HMmdJ6K3FQ", // Önemli günler: 24 Kasım Öğretmenler Günü, Öğretmenim Sensin
+    "g3a": "_zd9rLEPHos"   // Önemli günler: 3 Aralık Dünya Engelliler Günü, Yoktur Önümüzde Engel
   },
 
   /* 3) OYUNLAR: "Tıkır ve arkadaşları ile oyunlar" bölümü.
