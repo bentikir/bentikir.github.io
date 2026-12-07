@@ -18,6 +18,7 @@ window.BENTIKIR = {
     "04": "",  // Tam Bana Göre
     "05": "hgcQG6iOzZs",  // Sonbahar Sepeti
     "06": "LsW0N0nxzAw",  // Lıkır Lıkır Süt
+    "14": "e5t_zkXSpL4",  // Kar Yağar Lapa Lapa (kış şarkısı)
     "07": "OZIq_-n4rBk",  // Ellerimizi Yıkayalım
     "09": "NThmUFTA7So",  // Tıkır ve Arkadaşları
     "10": "KbstzF6fjKY",  // Günaydın!
